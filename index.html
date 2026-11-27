@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#e9e8df" />
+    <meta name="description" content="Portfólio independente de design gráfico e ilustração. Identidade visual, direção de arte e imagens com personalidade." />
+    <title>Portfólio — Designer gráfico & ilustrador</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="topbar">
+      <a class="wordmark" href="#inicio" aria-label="Voltar ao início">[ SEU NOME ]<span>®</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-principal">MENU <span aria-hidden="true">＋</span></button>
+      <nav id="nav-principal" class="nav" aria-label="Navegação principal">
+        <a href="#trabalhos">TRABALHOS <span>01</span></a>
+        <a href="#sobre">SOBRE <span>02</span></a>
+        <a href="#contato">CONTATO <span>03</span></a>
+      </nav>
+      <a class="availability" href="#contato"><i></i> DISPONÍVEL PARA PROJETOS</a>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-meta"><span>PORTFÓLIO INDEPENDENTE</span><span>DESIGN GRÁFICO · ILUSTRAÇÃO</span><span>BRASIL, 2025—26</span></div>
+        <div class="hero-title-wrap">
+          <p class="eyebrow">IDEIAS CLARAS. FORMAS INESPERADAS.</p>
+          <h1 id="hero-title">IMAGEM<br />COM <span class="outline-word">PULSO<span class="asterisk">✳</span></span></h1>
+          <div class="hero-stamp" aria-hidden="true"><span>FEITO<br />À MÃO</span><b>✳</b><small>DESDE<br />SEMPRE</small></div>
+        </div>
+        <div class="hero-bottom">
+          <p>Transformo boas perguntas<br />em identidades e imagens<br />que ficam na cabeça.</p>
+          <a class="scroll-link" href="#trabalhos"><span>ROLE PARA VER</span><b aria-hidden="true">↓</b></a>
+          <p class="hero-index">DESIGN COM INTENÇÃO<br />E UM POUCO DE ATRITO.</p>
+        </div>
+      </section>
+
+      <section class="work-section section-pad" id="trabalhos" aria-labelledby="work-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">01 — SELEÇÃO DE TRABALHOS</p><h2 id="work-title">PEÇAS<br />EM MOVIMENTO<span class="period">.</span></h2></div>
+          <p class="section-note">Cada projeto começa<br />com uma ideia e ganha<br />seu próprio ritmo.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filtrar trabalhos">
+          <button class="filter-button is-active" type="button" data-filter="Todos" aria-pressed="true">TUDO <span>04</span></button>
+          <button class="filter-button" type="button" data-filter="Identidade" aria-pressed="false">IDENTIDADE</button>
+          <button class="filter-button" type="button" data-filter="Ilustração" aria-pressed="false">ILUSTRAÇÃO</button>
+          <button class="filter-button" type="button" data-filter="Editorial" aria-pressed="false">EDITORIAL</button>
+          <span class="filter-hint">SELECIONE UMA CATEGORIA ↗</span>
+        </div>
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+        <p class="work-foot"><span>✳</span> ESTE É SÓ O COMEÇO. MAIS PROJETOS EM BREVE.</p>
+      </section>
+
+      <section class="statement" aria-label="Manifesto">
+        <p class="eyebrow">MENOS DECORAÇÃO. MAIS INTENÇÃO.</p>
+        <p class="statement-line">BOM DESIGN<br />NÃO PEDE <span>LICENÇA.</span></p>
+        <div class="statement-mark" aria-hidden="true">✳</div>
+        <p class="statement-caption">PENSA. QUESTIONA. APARECE.</p>
+      </section>
+
+      <section class="about-section section-pad" id="sobre" aria-labelledby="about-title">
+        <div class="about-kicker"><p class="eyebrow">02 — QUEM FAZ</p><span class="about-symbol" aria-hidden="true">(•‿•)</span></div>
+        <div class="about-copy"><h2 id="about-title">OI, EU SOU<br /><span>SEU NOME</span><span class="period">.</span></h2>
+          <div class="about-columns"><p>Designer gráfico e ilustrador independente. Gosto de ideias com personalidade, sistemas visuais que fazem sentido e imagens que não passam despercebidas.</p><p>Trabalho entre estratégia e experimentação — da primeira conversa até o último detalhe. Sempre com curiosidade, escuta e vontade de fazer algo singular.</p></div>
+          <div class="services"><span class="eyebrow">NO QUE POSSO AJUDAR</span><ul><li><span>01</span> IDENTIDADE VISUAL</li><li><span>02</span> DIREÇÃO DE ARTE</li><li><span>03</span> ILUSTRAÇÃO</li><li><span>04</span> DESIGN EDITORIAL</li></ul></div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contato" aria-labelledby="contact-title">
+        <div class="contact-top"><p class="eyebrow">03 — PRÓXIMO CAPÍTULO</p><span>VAMOS FAZER ACONTECER? ↘</span></div>
+        <h2 id="contact-title">TEM UMA<br />IDEIA<span class="outline-word">? BORA.</span></h2>
+        <div class="contact-bottom"><p>Me conta o que você está imaginando.<br />Eu respondo assim que puder.</p><a class="contact-link" href="mailto:seuemail@exemplo.com">SEUEMAIL@EXEMPLO.COM <span>↗</span></a></div>
+        <div class="contact-star" aria-hidden="true">✳</div>
+      </section>
+    </main>
+
+    <footer class="footer"><a class="wordmark" href="#inicio">[ SEU NOME ]<span>®</span></a><p>FEITO COM INTENÇÃO, NO BRASIL.<br />© <span id="year"></span> — TODOS OS DIREITOS RESERVADOS.</p><div class="social-links"><a href="https://instagram.com/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a><a href="https://www.behance.net/" target="_blank" rel="noreferrer">BEHANCE ↗</a><a href="#inicio">VOLTAR AO TOPO ↑</a></div></footer>
+
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title"><button class="dialog-close" type="button" aria-label="Fechar detalhes">FECHAR <span>×</span></button><div class="dialog-art" id="dialog-art"></div><div class="dialog-copy"><p class="eyebrow" id="dialog-category"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="dialog-meta"><span>DISCIPLINA</span><b id="dialog-discipline"></b></div></div></dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
