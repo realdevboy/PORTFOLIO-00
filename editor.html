@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#e9e8df" />
+    <title>Editor do portfólio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="editor.css" />
+    <script src="editor.js" defer></script>
+  </head>
+  <body class="editor-page">
+    <header class="topbar editor-topbar"><a class="wordmark" href="index.html">[ SEU PORTFÓLIO ]</a><span>EDITOR DE CONTEÚDO</span><a class="back-link" href="index.html">VOLTAR AO SITE ↗</a></header>
+    <main class="editor-main">
+      <section class="editor-intro"><p class="eyebrow">FERRAMENTA PESSOAL · 01</p><h1>SEU SITE.<br /><span>SUAS PALAVRAS.</span></h1><p>Edite os textos, projetos, imagens e links do portfólio sem mexer no código.</p><div class="editor-notice"><b>COMO AS ALTERAÇÕES FUNCIONAM</b><p>Salvar guarda as mudanças neste navegador para você ver o resultado. Para atualizar o site público para todo mundo, baixe o arquivo <code>content.json</code> e substitua o mesmo arquivo no repositório do GitHub.</p></div><div class="editor-actions"><button class="action-primary" id="save-button" type="button">SALVAR ALTERAÇÕES</button><button id="download-button" type="button">BAIXAR content.json ↓</button><label class="import-button" for="import-file">IMPORTAR content.json ↑</label><input id="import-file" type="file" accept="application/json,.json" hidden /><button class="reset-button" id="reset-button" type="button">RESTAURAR CONTEÚDO INICIAL</button><a class="preview-button" href="index.html" target="_blank" rel="noreferrer">ABRIR PREVIEW ↗</a></div><p class="editor-status" id="editor-status" role="status" aria-live="polite">Carregando conteúdo…</p></section>
+
+      <form id="editor-form">
+        <section class="editor-section"><div class="editor-section-title"><p class="eyebrow">01 — IDENTIDADE</p><h2>APRESENTAÇÃO</h2></div><div class="editor-fields two-col">
+          <label>Seu nome / assinatura<input data-key="brand" type="text" placeholder="Seu nome" /></label>
+          <label>Nome na seção sobre<input data-key="aboutName" type="text" placeholder="Seu nome" /></label>
+          <label>Disponibilidade<input data-key="availability" type="text" /></label>
+          <label>Cidade ou localização<input data-key="location" type="text" /></label>
+          <label>Etiqueta do topo<input data-key="heroLabel" type="text" /></label>
+          <label>Chamada principal<input data-key="heroEyebrow" type="text" /></label>
+          <label class="span-two">Texto de abertura<textarea data-key="heroIntro" rows="3"></textarea><small>Use uma linha por quebra de linha.</small></label>
+          <label class="span-two">Texto de introdução dos trabalhos<textarea data-key="workIntro" rows="3"></textarea></label>
+        </div></section>
+
+        <section class="editor-section"><div class="editor-section-title"><p class="eyebrow">02 — SOBRE</p><h2>SUA HISTÓRIA</h2></div><div class="editor-fields two-col">
+          <label>Título da seção<input data-key="aboutLead" type="text" /></label>
+          <label>Chamada de serviços<input data-key="servicesHeading" type="text" /></label>
+          <label class="span-two">Apresentação — parágrafo 1<textarea data-key="aboutParagraph1" rows="4"></textarea></label>
+          <label class="span-two">Apresentação — parágrafo 2<textarea data-key="aboutParagraph2" rows="4"></textarea></label>
+          <div class="service-editor span-two"><span>SERVIÇOS (um por campo)</span><div id="services-fields" class="editor-fields two-col"></div><button class="small-button" id="add-service" type="button">+ ADICIONAR SERVIÇO</button></div>
+        </div></section>
+
+        <section class="editor-section"><div class="editor-section-title"><p class="eyebrow">03 — CONTATO</p><h2>FACILITE O OI.</h2></div><div class="editor-fields two-col">
+          <label>Chamada do contato<input data-key="contactHeading" type="text" /></label>
+          <label>Segunda linha<input data-key="contactSubheading" type="text" /></label>
+          <label class="span-two">Texto de contato<textarea data-key="contactIntro" rows="2"></textarea></label>
+          <label>E-mail<input data-key="email" type="email" placeholder="voce@exemplo.com" /></label>
+          <label>Instagram (URL completa)<input data-key="instagram" type="url" placeholder="https://instagram.com/seuusuario" /></label>
+          <label>Behance (URL completa)<input data-key="behance" type="url" placeholder="https://behance.net/seuusuario" /></label>
+          <label>Texto de rodapé<input data-key="footerNote" type="text" /></label>
+        </div></section>
+
+        <section class="editor-section"><div class="editor-section-title project-heading"><div><p class="eyebrow">04 — PORTFÓLIO</p><h2>SEUS PROJETOS</h2></div><button class="small-button" id="add-project" type="button">+ ADICIONAR PROJETO</button></div><div id="project-editors" class="project-editors"></div></section>
+      </form>
+      <div class="editor-bottom-actions"><button class="action-primary" id="save-bottom" type="button">SALVAR ALTERAÇÕES</button><button id="download-bottom" type="button">BAIXAR content.json ↓</button><a href="index.html" target="_blank" rel="noreferrer">ABRIR PREVIEW ↗</a></div>
+    </main>
+    <footer class="editor-footer"><span>EDITOR DO PORTFÓLIO</span><a href="index.html">VOLTAR AO SITE ↑</a></footer>
+  </body>
+</html>

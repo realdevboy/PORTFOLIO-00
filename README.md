@@ -12,6 +12,10 @@ O site já pode ser publicado, mas os dados abaixo ainda são exemplos editávei
 - Ajuste a apresentação, serviços e localização ao seu perfil.
 - Atualize o ano/local na faixa superior se desejar.
 
+## Editor visual
+
+Abra `editor.html` pelo preview local ou pelo GitHub Pages. O editor permite ajustar os textos, serviços, links e projetos, enviar imagens (convertidas para WebP) e pré-visualizar as mudanças no mesmo navegador. **Salvar alterações** guarda o rascunho somente nesse navegador. Para publicar para todos, use **Baixar content.json** e substitua o arquivo `content.json` no GitHub com o arquivo baixado. Depois do commit, o Pages atualiza o site.
+
 ## Funções incluídas
 
 - Portfólio com filtros por identidade, ilustração e editorial.

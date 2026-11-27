@@ -1,0 +1,28 @@
+{
+  "brand": "[ SEU NOME ]",
+  "availability": "DISPONÍVEL PARA PROJETOS",
+  "heroLabel": "PORTFÓLIO INDEPENDENTE",
+  "location": "BRASIL, 2025—26",
+  "heroEyebrow": "IDEIAS CLARAS. FORMAS INESPERADAS.",
+  "heroIntro": "Transformo boas perguntas\nem identidades e imagens\nque ficam na cabeça.",
+  "workIntro": "Cada projeto começa\ncom uma ideia e ganha\nseu próprio ritmo.",
+  "aboutLead": "OI, EU SOU",
+  "aboutName": "SEU NOME",
+  "aboutParagraph1": "Designer gráfico e ilustrador independente. Gosto de ideias com personalidade, sistemas visuais que fazem sentido e imagens que não passam despercebidas.",
+  "aboutParagraph2": "Trabalho entre estratégia e experimentação — da primeira conversa até o último detalhe. Sempre com curiosidade, escuta e vontade de fazer algo singular.",
+  "servicesHeading": "NO QUE POSSO AJUDAR",
+  "services": ["IDENTIDADE VISUAL", "DIREÇÃO DE ARTE", "ILUSTRAÇÃO", "DESIGN EDITORIAL"],
+  "contactHeading": "TEM UMA",
+  "contactSubheading": "IDEIA? BORA.",
+  "contactIntro": "Me conta o que você está imaginando.\nEu respondo assim que puder.",
+  "email": "seuemail@exemplo.com",
+  "instagram": "https://instagram.com/",
+  "behance": "https://www.behance.net/",
+  "footerNote": "FEITO COM INTENÇÃO, NO BRASIL.",
+  "projects": [
+    {"id":"pulso","title":"Ritmo / Forma","category":"Identidade","discipline":"Identidade visual · Direção de arte","type":"ESTUDO AUTORAL","description":"Um exercício de identidade visual guiado por contraste, repetição e cor. Formas geométricas criam um sistema gráfico que pode crescer sem perder personalidade.","number":"01","art":"pulso","image":"","link":""},
+    {"id":"cidade","title":"Cidade em camadas","category":"Ilustração","discipline":"Ilustração · Cartaz","type":"SÉRIE DE ILUSTRAÇÕES","description":"Uma leitura imaginada da paisagem urbana brasileira: fachadas, janelas e linhas que se sobrepõem para contar como a cidade muda de escala.","number":"02","art":"cidade","image":"","link":""},
+    {"id":"materia","title":"Caderno de matéria","category":"Editorial","discipline":"Design editorial · Tipografia","type":"EXPERIMENTO EDITORIAL","description":"Estudo de linguagem editorial sobre forma e materialidade. Tipografia direta, composição assimétrica e uma paleta enxuta para dar espaço ao conteúdo.","number":"03","art":"materia","image":"","link":""},
+    {"id":"gesto","title":"Mãos à obra","category":"Ilustração","discipline":"Ilustração · Linguagem visual","type":"ESTUDO DE PERSONAGEM","description":"Uma pequena exploração sobre movimento e expressão, desenhada com uma forma contínua e uma paleta reduzida para manter o gesto no centro.","number":"04","art":"gesto","image":"","link":""}
+  ]
+}
